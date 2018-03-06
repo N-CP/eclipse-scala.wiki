@@ -3,7 +3,7 @@
 
 ### **Prerequisites:** 
 1.	JDK8
-2.	Python(2.7.14)
+2.	Python
 3.	PyCharm Community Edition
 4.	Spark
 
