@@ -62,9 +62,6 @@ Click on “OK”. Your java home will set.
 C:\Program Files\Java\jdk1.8.0_151\bin
 
 Click on “OK”.
-STEP-2: Download PycharmCE from following link.
- 	https://www.jetbrains.com/pycharm/download/#section=windows
-Download Community Edition as given bellow image
 
 7)	 After that save the changes by clicking “Ok” as following window.
 
@@ -76,60 +73,59 @@ Download Community Edition as given bellow image
 
 9)	Restart your machine and Check whether your java is installed or not.
 
-
 10)	Go to Command prompt and hit “java -version”. It will give following Output.
 
 <kbd>![java12](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/scala11.jpg)</kbd>
 
 
-STEP-2: Download PycharmCE from following link.
+**STEP-2**: Download Pycharm-CE from following link.
 
 https://www.jetbrains.com/pycharm/download/#section=windows
 
 * Download Community Edition as given bellow image
 
-![pycharm](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm1.jpg)
+<kbd>![pycharm](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm1.jpg)</kbd>
 
 * Install Pycharm 
 
 1)	Double click on downloaded file of pycharm. It will show following window
 
-![pycharm2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm2.jpg)
+<kbd>![pycharm2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm2.jpg)</kbd>
 
 2)	Hit “Next” It will give following window
 
-![pycharm3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm3.jpg)
+<kbd>![pycharm3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm3.jpg)</kbd>
 
 3)	Hit “Next”. It will give following window. Select the options as given below.
 
-![pycharm4](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm4.jpg)
+<kbd>![pycharm4](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm4.jpg)</kbd>
 
 4)	Hit “Next”. It will Show following window.
 
-![pycharm5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm5.jpg)
+<kbd>![pycharm5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm5.jpg)</kbd>
 
 5)	Click on “Install”. After installation click on “Finish” as given in following window.
 
-![pycharm6](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm6.jpg)
+<kbd>![pycharm6](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm6.jpg)</kbd>
 
 6)	Pycharm is installed. Run pycharm. It will ask to agree terms and conditions.
 
-![pycharm7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm7.png)
+<kbd>![pycharm7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm7.png)</kbd>
 
 
 7)	Click on “Accept”. It will show following window.
 
-![pycharm8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm8.jpg)
+<kbd>![pycharm8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm8.jpg)</kbd>
 
 8)	You can skip this step. Click on skip. It will give following result
 
-![pycharm9](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm9.jpg)
+<kbd>![pycharm9](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm9.jpg)</kbd>
 
 9)	Select “Open” or “Create New Project”. UI for Pycharm will Occur as follow
 
-![pycharm10](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm10.jpg)
+<kbd>![pycharm10](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/pycharm10.jpg)</kbd>
 
-STEP-3: Download &Install Python from following link.
+**STEP-3**: Download &Install Python from following link.
 
 https://www.python.org/downloads/release/python-2714/
 
@@ -137,15 +133,15 @@ https://www.python.org/downloads/release/python-2714/
 
 1)	Double Click on downloaded file. Follow the below steps
 
-![python1](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python1.jpg)
+<kbd>![python1](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python1.jpg)</kbd>
 
 2)	Click on “Next”. 
 
-![python2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python2.jpg)
+<kbd>![python2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python2.jpg)</kbd>
 
 3)	Click on “Next”.
 
-![python3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python3.jpg)
+<kbd>![python3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python3.jpg)</kbd>
 
 4)	Click on “Next”.
 
@@ -157,18 +153,22 @@ Go to the =>   control panel >Advance System Settings > Environment variables. A
 
 6)	Click on “New” in User variables and add path as below and click “OK”.
 
-![python5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python5.jpg)
+<kbd>![python5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python5.jpg)</kbd>
 
 7)	Again click on “Path” under System Variables and click on “Edit” and add the path of python as follow and click “OK”.
 
-![python7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python6.jpg)
+<kbd>![python7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python6.jpg)</kbd>
 
 8)	Restart PC and Check your python is installed or not using command prompt as follow
 
-![python8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python7.jpg)
+<kbd>![python8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/python7.jpg)</kbd>
 
 
-STEP-4: Download & Install Spark from following link
+9) You can install python by downloading anaconda. It will install all the packages as well as some python editor related to python. Following is the link to download the anaconda.
+
+https://www.anaconda.com/download/
+
+**STEP-4**: Download & Install Spark from following link
 
 https://spark.apache.org/downloads.html
 
@@ -178,60 +178,63 @@ Go to the =>   control panel >Advance System Settings > Environment variables. A
 
 2)	Click on “New” in User variables and add path as below and click “OK”.
 
-![spark1](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark1.jpg)
+<kbd>![spark1](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark1.jpg)</kbd>
  
 3)	Again click on “Path” under System Variables and click on “Edit” and add the path of Spark as follow and click “OK”.
 
-![spark2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark2.jpg)
+<kbd>![spark2](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark2.jpg)</kbd>
  
-STEP-5: Download Hadoop for providing winutils for spark from following link
+**STEP-5**: Download Hadoop for providing winutils for spark from following link
 
 https://github.com/steveloughran/winutils
 
 1)	Download zip file and extract it. Move the relevant hadoop folder in another folder and give the path of hadoop in environment variables to set hadoop home as follow
 
-![spark3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark3.jpg)
+<kbd>![spark3](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark3.jpg)</kbd>
  
 2)	Again click on “Path” under System Variables and click on “Edit” and add the path of Hadoop as follow and click “OK”.
 
-![spark4](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark4.jpg)
+<kbd>![spark4](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark4.jpg)</kbd>
  
 3)	Check your spark is correctly installed or not by using following command in command prompt
->> spark-shell (It will give following result)
 
-![spark5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark5.jpg)
+>>spark-shell                
+
+* It will give following result
+
+<kbd>![spark5](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark5.jpg)</kbd>
  
 
-STEP-6: Install Pyspark as follow.
+**STEP-6:** Install Pyspark as follow.
   
-![spark6](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark6.jpg)
+<kbd>![spark6](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark6.jpg)</kbd>
 
 1)	Check whether your pyspark is working or not as follow
  
-![spark7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark7.jpg)
+<kbd>![spark7](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark7.jpg)</kbd>
 
-STEP-7: Create project in Pycharm
+**STEP-7**: Create project in Pycharm
 
 
 1)	Open the pycharm community edition
 
 Click on “File>New project” It will give following window
 
-![spark8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark8.jpg)
+<kbd>![spark8](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark8.jpg)</kbd>
  
 2)	Give your project name and select the python interpreter as above.
 
 
 3)	Then click on your “Project>New>Python file” It will give the following window
   
-![spark9](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark9.jpg)
+<kbd>![spark9](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark9.jpg)</kbd>
 
 Give the file name and hit “OK”. It will create a python file where you can write your code.
 
 
 4)	Following is the sample pyspark code in pycharm
 
-![spark10](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark10.jpg)
+<kbd>![spark10](https://github.com/N-CP/eclipse-scala/blob/master/eclipse/spark10.jpg)</kbd>
 
 **Code –**
 
